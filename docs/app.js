@@ -14,13 +14,6 @@ const modes = {
     description: "One stylus activation starts collision-checked preparation and normal alignment. The robot then enters the hemisphere and centres the stylus before handing translation to the operator.",
     features: ["Automatic preparation ends inside the dome.", "The tool keeps pointing along the inward normal.", "Motion guards and bounded force cues remain active."],
     diagram: "The solid blue marker shows entry at the hemisphere apex. Automatic preparation continues inside before operator handover."
-  },
-  autonomous: {
-    kicker: "A planned arm-approach sequence.",
-    title: "From stand-off to the flower centre.",
-    description: "After an explicit start, the arm plans stand-off positioning, tip-held normal alignment, and a straight final approach. This is a separate workflow from Assisted handover.",
-    features: ["Collision-checked planning with a locked target.", "The planned endpoint is the flower centre.", "The base does not autonomously navigate between plants."],
-    diagram: "A conceptual straight approach follows the inward flower normal from the stand-off to the flower centre."
   }
 };
 
