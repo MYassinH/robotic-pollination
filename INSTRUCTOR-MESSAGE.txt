@@ -1,13 +1,14 @@
-Subject: Cognitive robotics project - website and paper
+Subject: ROBO 755 Cognitive Robotics - project website and paper
 
-Dear [Instructor's name],
+Dear Dr. Jorge Dias,
 
-We have prepared a website for our visual-haptic shared-autonomy project:
+We have prepared a website for our ROBO 755 Cognitive Robotics project on
+visual-haptic shared autonomy:
 https://myassinh.github.io/robotic-pollination/
 
 It includes the project overview, control-mode explanation, current paper,
-team members, and GitHub link. The demonstration video and remaining
-course details are marked as pending and will be added shortly.
+team members, and GitHub link. The demonstration video is marked as
+pending and will be added shortly.
 
 We would appreciate your feedback.
 

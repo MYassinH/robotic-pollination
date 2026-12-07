@@ -118,7 +118,7 @@ fetch("project.json", { cache: "no-cache" }).then(response => {
 }).then(config => {
   const course = typeof config.courseName === "string" ? config.courseName.trim() : "";
   if (course) {
-    const target = document.querySelector("#course-name"); target.textContent = [course, config.courseCode].filter(Boolean).join(" · "); target.classList.remove("placeholder-text");
+    const target = document.querySelector("#course-name"); target.textContent = [config.courseCode, course].filter(Boolean).join(" · "); target.classList.remove("placeholder-text");
   }
   if (Array.isArray(config.instructors) && config.instructors.some(name => typeof name === "string" && name.trim())) {
     const target = document.querySelector("#instructor-names"); target.textContent = config.instructors.filter(name => typeof name === "string" && name.trim()).join(", "); target.classList.remove("placeholder-text");
@@ -128,7 +128,9 @@ fetch("project.json", { cache: "no-cache" }).then(response => {
     if (members.length) document.querySelector("#team-list").replaceChildren(...members.map(member => {
       const row = document.createElement("div"); row.className = "team-member";
       const initials = document.createElement("span"); initials.className = "initials"; initials.setAttribute("aria-hidden", "true"); initials.textContent = member.initials || member.name.split(/\s+/).slice(0,2).map(part => part[0]).join("");
-      const copy = document.createElement("div"); const name = document.createElement("h3"); name.textContent = member.name; const role = document.createElement("p"); role.textContent = member.role || "Project team"; copy.append(name,role); row.append(initials,copy); return row;
+      const copy = document.createElement("div"); const name = document.createElement("h3"); name.textContent = member.name; copy.append(name);
+      if (typeof member.role === "string" && member.role.trim()) { const role = document.createElement("p"); role.textContent = member.role.trim(); copy.append(role); }
+      row.append(initials,copy); return row;
     }));
   }
   const paper = safeUrl(config.paperUrl);

@@ -10,13 +10,14 @@ It does not change access to the private robot implementation repository.
 GitHub Pages serves the docs/ folder of the main branch. docs/.nojekyll
 keeps the site as ordinary static HTML/CSS/JavaScript with no framework build.
 
-MISSING DETAILS AND VIDEO
-Edit docs/project.json to provide courseName, courseCode, and instructors.
+COURSE DETAILS AND MISSING VIDEO
+Course: ROBO 755 Cognitive Robotics. Instructor: Dr. Jorge Dias.
+These are set in docs/project.json; member names have no generic role labels.
 For a video, copy an MP4/WebM into docs/media/ and set videoUrl to the
 relative filename, e.g. media/demonstration.mp4. Alternatively use a YouTube
 watch/share URL. A file can be uploaded in this conversation or supplied by
 local file path; ask the assistant to update and publish the GitHub website.
-Current placeholders remain visible until real information is supplied.
+The video placeholder remains visible until a recording is supplied.
 
 UPDATING THE PAPER
 Run make refresh-paper. It compiles the manuscript in the parent workspace,
