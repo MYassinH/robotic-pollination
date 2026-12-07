@@ -1,15 +1,26 @@
 {
   "courseName": "Cognitive Robotics",
   "courseCode": "ROBO 755",
-  "instructors": ["Dr. Jorge Dias"],
+  "instructors": [
+    "Dr. Jorge Dias"
+  ],
   "members": [
-    {"name": "Mohd. Yassin Ibrahim", "initials": "MY"},
-    {"name": "Omar Belal", "initials": "OB"},
-    {"name": "Nur Cholis Majid", "initials": "NM"}
+    {
+      "name": "Mohd. Yassin Ibrahim",
+      "initials": "MY"
+    },
+    {
+      "name": "Omar Belal",
+      "initials": "OB"
+    },
+    {
+      "name": "Nur Cholis Majid",
+      "initials": "NM"
+    }
   ],
   "githubUrl": "https://github.com/MYassinH/cogrobo_proj",
   "repositoryPrivate": true,
   "paperUrl": "assets/project-paper.pdf",
-  "paperPages": 9,
+  "paperPages": 11,
   "videoUrl": ""
 }

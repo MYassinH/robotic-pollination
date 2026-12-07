@@ -25,7 +25,9 @@ UPDATING THE PAPER
 Run make refresh-paper. It compiles the manuscript in the parent workspace,
 copies its PDF to docs/assets/project-paper.pdf, refreshes the thumbnail,
 and updates the configured page count. Then commit and push these website
-changes. The manuscript still has its planned control-plot placeholders.
+changes. Recorded control plots are displayed in the paper and on the website.
+Their PDFs and PNG previews are in docs/assets/. The red position references
+come from the older camera estimate documented in the paper.
 
 PREVIEW AND CHECKS
 Run make check, then make preview and open http://127.0.0.1:8765.

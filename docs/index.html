@@ -121,7 +121,33 @@
       </div>
     </section>
 
-    <section id="demo" class="section section-tinted" aria-labelledby="demo-title">
+    <section id="results" class="section section-tinted" aria-labelledby="results-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">Recorded examples</p><h2 id="results-title">Approach, alignment, and force.</h2></div><p>Robot motion and operator feedback<br class="desktop-break"> from the simulation.</p></div>
+        <p class="results-intro">The Assisted example settles into a gradual final approach and maintains normal alignment. The Manual example includes lower Z excursions relative to the shared flower-centre reference. These observations illustrate the intended limitation of excessive inward motion; plant damage has not been measured.</p>
+        <div class="results-grid">
+          <figure class="result-card">
+            <a href="assets/assisted_position.pdf" target="_blank" rel="noopener" aria-label="Open the full-size Assisted position plot"><img src="assets/assisted_position.png" alt="Assisted contact-tip X, Y and Z over time, with black automatic-approach references and red flower-centre references" width="961" height="691" loading="lazy"></a>
+            <figcaption><h3>Assisted approach</h3><p>Automatic preparation is followed by smaller operator-controlled movements. Black dashed lines mark the hemisphere approach target; red dashed lines mark the older camera estimate of the flower centre.</p><a class="text-link" href="assets/assisted_position.pdf" target="_blank" rel="noopener">Open full-size plot</a></figcaption>
+          </figure>
+          <figure class="result-card">
+            <a href="assets/manual_position.pdf" target="_blank" rel="noopener" aria-label="Open the full-size Manual position plot"><img src="assets/manual_position.png" alt="Manual contact-tip X, Y and Z over time with red flower-centre references and an extended Y-axis range" width="958" height="836" loading="lazy"></a>
+            <figcaption><h3>Manual approach</h3><p>The operator controls direction and depth. Z moves to both sides of the red flower-centre reference, including lower excursions. The Y range is extended to show the shared reference.</p><a class="text-link" href="assets/manual_position.pdf" target="_blank" rel="noopener">Open full-size plot</a></figcaption>
+          </figure>
+          <figure class="result-card">
+            <a href="assets/assisted_normal_alignment.pdf" target="_blank" rel="noopener" aria-label="Open the full-size normal-alignment plot"><img src="assets/assisted_normal_alignment.png" alt="Normal-alignment error falls smoothly from approximately 95 degrees to near zero during automatic preparation and remains small afterward" width="853" height="487" loading="lazy"></a>
+            <figcaption><h3>Normal alignment</h3><p>In the same run as the Assisted position plot, automatic preparation reduces the initial pointing error to near zero. Alignment remains close during later operator control.</p><a class="text-link" href="assets/assisted_normal_alignment.pdf" target="_blank" rel="noopener">Open full-size plot</a></figcaption>
+          </figure>
+          <figure class="result-card">
+            <a href="assets/assisted_force_run.pdf" target="_blank" rel="noopener" aria-label="Open the full-size commanded-force plot"><img src="assets/assisted_force_run.png" alt="Touch X commanded X, Y and Z force components and force magnitude after handover, with intermittent pulses below the magnitude ceiling" width="958" height="750" loading="lazy"></a>
+            <figcaption><h3>Commanded force</h3><p>Post-handover device commands show intermittent resistance consistent with the virtual fixtures. This is feedback rendered to the operator, rather than a measured force on the flower.</p><a class="text-link" href="assets/assisted_force_run.pdf" target="_blank" rel="noopener">Open full-size plot</a></figcaption>
+          </figure>
+        </div>
+        <p class="small-note results-note">Both position plots use the independently saved camera estimate X = 0.13793, Y = 1.37197, Z = 0.68818 m in the Gazebo world frame. It was recovered from an older run. The examples have different starting poses and durations; they are illustrative rather than a controlled paired comparison. The paper explains the reference annotations and their limits.</p>
+      </div>
+    </section>
+
+    <section id="demo" class="section" aria-labelledby="demo-title">
       <div class="container demo-grid">
         <div><p class="eyebrow">See the system</p><h2 id="demo-title">From perception<br>to guided approach.</h2><p>The demonstration will follow a selected flower from detection to automatic preparation and operator-assisted movement.</p><ul class="demo-outline"><li>Flower detection and target selection</li><li>Normal alignment and hemisphere entry</li><li>Touch X translation and force feedback</li><li>Manual and Assisted approach comparison</li></ul><span class="pending-label" id="video-status">Demonstration video pending</span></div>
         <div id="video-container" class="video-container">
@@ -137,7 +163,7 @@
       <div class="container">
         <div class="paper-layout">
           <a class="paper-cover" href="assets/project-paper.pdf" target="_blank" rel="noopener" data-paper-link aria-label="Open the current project paper"><img src="assets/paper-cover.jpg" alt="First page of the project paper, Visual–Haptic Shared Autonomy for Robotic Pollination in Greenhouse Environments" width="657" height="850" loading="lazy"></a>
-          <div class="paper-copy"><p class="eyebrow">The paper &amp; code</p><h2 id="paper-title">The method,<br>in more detail.</h2><p class="paper-full-title">Visual–Haptic Shared Autonomy for Robotic Pollination in Greenhouse Environments</p><p>The working paper describes the perception pipeline, hemisphere approach, haptic motion mapping, force rendering, and planned comparisons.</p><p class="paper-meta">Working draft <span>·</span> PDF <span>·</span> <span id="paper-pages">9 pages</span></p><div class="button-row"><a class="button button-primary" href="assets/project-paper.pdf" target="_blank" rel="noopener" data-paper-link>Open paper</a><a class="button button-secondary" href="assets/project-paper.pdf" download="KU-Robotic-Pollination-Paper.pdf" data-paper-download>Download PDF</a></div><p class="small-note">The draft includes placeholders for the recorded control plots.</p><div class="repository-row"><div><h3>Explore the implementation</h3><p>ROS, Unity, Quest 3, and Touch X integration.</p></div><a class="text-link" href="https://github.com/MYassinH/cogrobo_proj" target="_blank" rel="noopener noreferrer" data-github-link>GitHub repository</a></div><p class="small-note" id="repository-note">The repository is currently private; GitHub access is required.</p></div>
+          <div class="paper-copy"><p class="eyebrow">The paper &amp; code</p><h2 id="paper-title">The method,<br>in more detail.</h2><p class="paper-full-title">Visual–Haptic Shared Autonomy for Robotic Pollination in Greenhouse Environments</p><p>The working paper describes the perception pipeline, hemisphere approach, haptic motion mapping, force rendering, and recorded control examples.</p><p class="paper-meta">Working draft <span>·</span> PDF <span>·</span> <span id="paper-pages">11 pages</span></p><div class="button-row"><a class="button button-primary" href="assets/project-paper.pdf" target="_blank" rel="noopener" data-paper-link>Open paper</a><a class="button button-secondary" href="assets/project-paper.pdf" download="KU-Robotic-Pollination-Paper.pdf" data-paper-download>Download PDF</a></div><p class="small-note">Includes recorded position, normal-alignment and commanded-force plots.</p><div class="repository-row"><div><h3>Explore the implementation</h3><p>ROS, Unity, Quest 3, and Touch X integration.</p></div><a class="text-link" href="https://github.com/MYassinH/cogrobo_proj" target="_blank" rel="noopener noreferrer" data-github-link>GitHub repository</a></div><p class="small-note" id="repository-note">The repository is currently private; GitHub access is required.</p></div>
         </div>
         <details class="paper-preview"><summary>Preview the paper on this page</summary><div id="paper-embed"><p><a href="assets/project-paper.pdf" target="_blank" rel="noopener" data-paper-link>Open the PDF in a new tab</a> if your browser does not support the preview.</p></div></details>
       </div>
