@@ -13,6 +13,8 @@ keeps the site as ordinary static HTML/CSS/JavaScript with no framework build.
 COURSE DETAILS AND MISSING VIDEO
 Course: ROBO 755 Cognitive Robotics. Instructor: Dr. Jorge Dias.
 These are set in docs/project.json; member names have no generic role labels.
+The acknowledgements are listed in docs/index.html with the same styling as
+the team members, without individual role descriptions.
 For a video, copy an MP4/WebM into docs/media/ and set videoUrl to the
 relative filename, e.g. media/demonstration.mp4. Alternatively use a YouTube
 watch/share URL. A file can be uploaded in this conversation or supplied by

@@ -5,7 +5,7 @@ TIAGo simulation, and Touch X shared control.
 
 **Website:** https://myassinh.github.io/robotic-pollination/
 
-The website includes the project overview, control-mode illustration, team,
+The website includes the project overview, control-mode illustration, team, acknowledgements,
 current paper, and a demonstration-video section. The course is ROBO 755
 Cognitive Robotics, instructed by Dr. Jorge Dias. The demonstration
 recording is marked as pending until supplied.
