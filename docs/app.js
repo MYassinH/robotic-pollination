@@ -12,8 +12,8 @@ const modes = {
     kicker: "Prepare automatically. Translate together.",
     title: "An aligned start, then human control.",
     description: "One stylus activation starts collision-checked preparation and normal alignment. The robot then enters the hemisphere and centres the stylus before handing translation to the operator.",
-    features: ["Entry is inside the dome, before the flower plane.", "The tool keeps pointing along the inward normal.", "Motion guards and bounded force cues remain active."],
-    diagram: "The tip moves along the flower normal to an entry point inside a hemisphere. Operator translation then remains within the constrained workspace."
+    features: ["Automatic preparation ends inside the dome.", "The tool keeps pointing along the inward normal.", "Motion guards and bounded force cues remain active."],
+    diagram: "The solid blue marker shows entry at the hemisphere apex. Automatic preparation continues inside before operator handover."
   },
   autonomous: {
     kicker: "A planned arm-approach sequence.",

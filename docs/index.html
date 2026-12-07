@@ -93,13 +93,13 @@
               <p class="mode-kicker" id="mode-kicker">Prepare automatically. Translate together.</p>
               <h3 id="mode-title">An aligned start, then human control.</h3>
               <p id="mode-description">One stylus activation starts collision-checked preparation and normal alignment. The robot then enters the hemisphere and centres the stylus before handing translation to the operator.</p>
-              <ul class="mode-features" id="mode-features"><li>Entry is inside the dome, before the flower plane.</li><li>The tool keeps pointing along the inward normal.</li><li>Motion guards and bounded force cues remain active.</li></ul>
+              <ul class="mode-features" id="mode-features"><li>Automatic preparation ends inside the dome.</li><li>The tool keeps pointing along the inward normal.</li><li>Motion guards and bounded force cues remain active.</li></ul>
             </div>
           </div>
           <figure class="workspace-figure" data-active-mode="assisted">
             <svg id="workspace-diagram" viewBox="0 0 480 360" role="img" aria-labelledby="workspace-title workspace-desc">
               <title id="workspace-title">Assisted flower-approach schematic</title>
-              <desc id="workspace-desc">The tip moves along the flower normal to an entry point inside a hemisphere. Operator translation then remains within the constrained workspace.</desc>
+              <desc id="workspace-desc">The solid blue marker shows entry at the hemisphere apex. Automatic preparation continues inside before operator handover.</desc>
               <defs><linearGradient id="dome-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e9f2fd"/><stop offset="100%" stop-color="#f7faff"/></linearGradient></defs>
               <path class="dome" d="M75 281 A165 165 0 0 1 405 281 Z" fill="url(#dome-fill)" stroke="#b2cbea" stroke-width="1.5"/>
               <path d="M47 281H436" stroke="#b5bfc9" stroke-width="1"/>
@@ -111,11 +111,11 @@
               <g class="flower-mark" transform="translate(240 281)">
                 <ellipse cy="-10" rx="7" ry="11" fill="#fff" stroke="#8b9aa5"/><ellipse cy="-10" rx="7" ry="11" transform="rotate(72)" fill="#fff" stroke="#8b9aa5"/><ellipse cy="-10" rx="7" ry="11" transform="rotate(144)" fill="#fff" stroke="#8b9aa5"/><ellipse cy="-10" rx="7" ry="11" transform="rotate(216)" fill="#fff" stroke="#8b9aa5"/><ellipse cy="-10" rx="7" ry="11" transform="rotate(288)" fill="#fff" stroke="#8b9aa5"/><circle r="6" fill="#d5ae52"/>
               </g>
-              <g class="assisted-path"><path d="M240 79V176" stroke="#075cbd" stroke-width="3" stroke-linecap="round"/><circle cx="240" cy="176" r="7" fill="#075cbd" stroke="white" stroke-width="3"/><path d="M240 183Q271 205 263 236" stroke="#075cbd" stroke-width="2" stroke-dasharray="3 5" fill="none"/><circle cx="263" cy="236" r="5" fill="white" stroke="#075cbd" stroke-width="2"/><path d="M253 176H308" stroke="#8597ac"/><text x="317" y="181" class="diagram-label">Entry point</text><text x="272" y="248" class="diagram-label">Operator control</text></g>
+              <g class="assisted-path"><path d="M240 79V116" stroke="#075cbd" stroke-width="3" stroke-linecap="round"/><circle cx="240" cy="116" r="7" fill="#075cbd" stroke="white" stroke-width="3"/><path d="M240 123Q271 185 263 236" stroke="#075cbd" stroke-width="2" stroke-dasharray="3 5" fill="none"/><circle cx="263" cy="236" r="5" fill="white" stroke="#075cbd" stroke-width="2"/><path d="M253 116H308" stroke="#8597ac"/><text x="317" y="121" class="diagram-label">Entry at apex</text><text x="272" y="248" class="diagram-label">Operator control</text></g>
               <g class="manual-path"><path d="M350 76C330 130 316 161 284 212S257 264 251 308" stroke="#687888" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="251" cy="308" r="6" fill="#687888" stroke="white" stroke-width="2"/><text x="309" y="153" class="diagram-label">Operator-directed</text></g>
               <g class="autonomous-path"><path d="M240 79V274" stroke="#075cbd" stroke-width="3" stroke-linecap="round"/><circle cx="240" cy="279" r="7" fill="#075cbd" stroke="white" stroke-width="3"/><text x="267" y="201" class="diagram-label">Planned approach</text></g>
             </svg>
-            <figcaption>Conceptual cross-section · illustrative paths, not recorded data</figcaption>
+            <figcaption>Conceptual cross-section · Entry is shown at the apex; control handover occurs inside. Paths are illustrative, not recorded data.</figcaption>
           </figure>
         </div>
       </div>
