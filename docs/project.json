@@ -1,0 +1,15 @@
+{
+  "courseName": "",
+  "courseCode": "",
+  "instructors": [],
+  "members": [
+    {"name": "Mohd. Yassin Ibrahim", "initials": "MY", "role": "Project team"},
+    {"name": "Omar Belal", "initials": "OB", "role": "Project team"},
+    {"name": "Nur Cholis Majid", "initials": "NM", "role": "Project team"}
+  ],
+  "githubUrl": "https://github.com/MYassinH/cogrobo_proj",
+  "repositoryPrivate": true,
+  "paperUrl": "assets/project-paper.pdf",
+  "paperPages": 9,
+  "videoUrl": ""
+}

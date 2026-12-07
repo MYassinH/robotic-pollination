@@ -1,0 +1,15 @@
+Subject: Cognitive robotics project - website and paper
+
+Dear [Instructor's name],
+
+We have prepared a website for our visual-haptic shared-autonomy project:
+https://myassinh.github.io/robotic-pollination/
+
+It includes the project overview, control-mode explanation, current paper,
+team members, and GitHub link. The demonstration video and remaining
+course details are marked as pending and will be added shortly.
+
+We would appreciate your feedback.
+
+Best regards,
+Mohd. Yassin Ibrahim, Omar Belal, and Nur Cholis Majid

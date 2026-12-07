@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="A Khalifa University course project exploring RGB-D flower perception, TIAGo robotics, and visual–haptic shared autonomy for strawberry-flower approach.">
+  <meta property="og:title" content="Visual–Haptic Shared Autonomy for Robotic Pollination">
+  <meta property="og:description" content="Explore the project, control modes, paper, code, and team behind an operator-assisted flower-approach system.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://myassinh.github.io/robotic-pollination/">
+  <meta property="og:image" content="https://myassinh.github.io/robotic-pollination/assets/robot.png">
+  <meta property="og:image:alt" content="TIAGo robot beside strawberry plants in the project simulation">
+  <link rel="canonical" href="https://myassinh.github.io/robotic-pollination/">
+  <title>Visual–Haptic Shared Autonomy · Khalifa University</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="university-brand" href="https://www.ku.ac.ae/" target="_blank" rel="noopener noreferrer" aria-label="Khalifa University website">
+        <img src="assets/ku-logo.png" alt="Khalifa University — جامعة خليفة" width="309" height="66">
+      </a>
+      <div class="header-label">Cognitive robotics project</div>
+      <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false"><span>Menu</span><span class="menu-lines" aria-hidden="true"></span></button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#overview">Overview</a>
+        <a href="#approach">Approach</a>
+        <a href="#demo">Demo</a>
+        <a href="#paper">Paper</a>
+        <a href="#team">Team</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="project-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Khalifa University · Course project</p>
+        <h1 id="project-title">Visual–haptic<br>shared autonomy<br><span>for robotic pollination.</span></h1>
+        <p class="hero-description">Human judgement, robotic guidance. Exploring how vision and haptic feedback can help an operator approach delicate strawberry flowers.</p>
+        <div class="button-row">
+          <a class="button button-primary" href="assets/project-paper.pdf" target="_blank" rel="noopener" data-paper-link>Read the paper</a>
+          <a class="button button-secondary" href="#demo">Explore the demo</a>
+        </div>
+        <a class="text-link github-hero" href="https://github.com/MYassinH/cogrobo_proj" target="_blank" rel="noopener noreferrer" data-github-link>
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.86c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.64.35-1.08.64-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.6 9.6 0 0 1 12 6.84c.85 0 1.71.11 2.51.34 1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+          Project on GitHub
+        </a>
+        <p class="technology-line">ROS 2 Humble <span>·</span> TIAGo <span>·</span> Touch X <span>·</span> Meta Quest 3</p>
+      </div>
+      <figure class="hero-figure">
+        <div class="image-shell">
+          <img class="hero-image" src="assets/robot.png" alt="The simulated TIAGo robot beside a raised bed of strawberry plants inside the greenhouse" width="1236" height="1190" fetchpriority="high">
+          <span class="image-label">Gazebo simulation</span>
+        </div>
+        <figcaption><span>A robot. A flower. A human in the loop.</span><span>Project environment</span></figcaption>
+      </figure>
+    </section>
+
+    <section id="overview" class="section section-tinted" aria-labelledby="overview-title">
+      <div class="container overview-grid">
+        <div>
+          <p class="eyebrow">The project</p>
+          <h2 id="overview-title">Small targets.<br>Carefully guided movement.</h2>
+          <p>Approaching a flower inside foliage takes more than finding its position. The tool also needs a suitable direction, a controlled approach, and an operator who can respond to uncertainty.</p>
+          <p>This project brings those pieces together: RGB-D perception estimates flower poses, a TIAGo arm performs the motion, and Touch X feedback lets the operator feel virtual guidance boundaries. A Unity interface and Meta Quest 3 provide a synchronized view.</p>
+          <p class="scope-note">The platform studies flower approach in simulation. Physical plant damage and biological pollination effectiveness have not been measured.</p>
+        </div>
+        <dl class="method-list">
+          <div><dt><span class="method-symbol" aria-hidden="true">◎</span>Perceive</dt><dd>Estimate flower centres, outward normals, and diameters from RGB-D images, then track and select a target.</dd></div>
+          <div><dt><span class="method-symbol" aria-hidden="true">⌖</span>Prepare</dt><dd>Find a feasible normal posture and move the contact tip to a verified point inside the flower-relative hemisphere.</dd></div>
+          <div><dt><span class="method-symbol" aria-hidden="true">◌</span>Assist</dt><dd>Hand translation to the operator while maintaining normal pointing, motion guards, and bounded virtual-fixture forces.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="approach" class="section" aria-labelledby="approach-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">How it works</p><h2 id="approach-title">Three ways to approach.</h2></div><p>Explore how responsibility moves<br class="desktop-break"> between the operator and the robot.</p></div>
+        <div class="mode-layout">
+          <div class="mode-copy">
+            <div class="mode-tabs" role="tablist" aria-label="Robot control mode">
+              <button id="tab-manual" role="tab" aria-selected="false" aria-controls="mode-panel" tabindex="-1" data-mode="manual">Manual</button>
+              <button id="tab-assisted" role="tab" aria-selected="true" aria-controls="mode-panel" tabindex="0" data-mode="assisted">Assisted</button>
+              <button id="tab-autonomous" role="tab" aria-selected="false" aria-controls="mode-panel" tabindex="-1" data-mode="autonomous">Autonomous</button>
+            </div>
+            <div id="mode-panel" role="tabpanel" aria-labelledby="tab-assisted" tabindex="0">
+              <p class="mode-kicker" id="mode-kicker">Prepare automatically. Translate together.</p>
+              <h3 id="mode-title">An aligned start, then human control.</h3>
+              <p id="mode-description">One stylus activation starts collision-checked preparation and normal alignment. The robot then enters the hemisphere and centres the stylus before handing translation to the operator.</p>
+              <ul class="mode-features" id="mode-features"><li>Entry is inside the dome, before the flower plane.</li><li>The tool keeps pointing along the inward normal.</li><li>Motion guards and bounded force cues remain active.</li></ul>
+            </div>
+          </div>
+          <figure class="workspace-figure" data-active-mode="assisted">
+            <svg id="workspace-diagram" viewBox="0 0 480 360" role="img" aria-labelledby="workspace-title workspace-desc">
+              <title id="workspace-title">Assisted flower-approach schematic</title>
+              <desc id="workspace-desc">The tip moves along the flower normal to an entry point inside a hemisphere. Operator translation then remains within the constrained workspace.</desc>
+              <defs><linearGradient id="dome-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e9f2fd"/><stop offset="100%" stop-color="#f7faff"/></linearGradient></defs>
+              <path class="dome" d="M75 281 A165 165 0 0 1 405 281 Z" fill="url(#dome-fill)" stroke="#b2cbea" stroke-width="1.5"/>
+              <path d="M47 281H436" stroke="#b5bfc9" stroke-width="1"/>
+              <path d="M240 306V56" stroke="#a5b7cb" stroke-width="1" stroke-dasharray="5 6"/>
+              <path class="guard-line" d="M90 270H390" stroke="#7e9fc7" stroke-width="1" stroke-dasharray="4 5"/>
+              <text x="253" y="65" class="diagram-label">Flower normal</text>
+              <text x="353" y="305" class="diagram-label">Flower plane</text>
+              <text x="97" y="208" class="diagram-label dome-label">Hemisphere</text>
+              <g class="flower-mark" transform="translate(240 281)">
+                <ellipse cy="-10" rx="7" ry="11" fill="#fff" stroke="#8b9aa5"/><ellipse cy="-10" rx="7" ry="11" transform="rotate(72)" fill="#fff" stroke="#8b9aa5"/><ellipse cy="-10" rx="7" ry="11" transform="rotate(144)" fill="#fff" stroke="#8b9aa5"/><ellipse cy="-10" rx="7" ry="11" transform="rotate(216)" fill="#fff" stroke="#8b9aa5"/><ellipse cy="-10" rx="7" ry="11" transform="rotate(288)" fill="#fff" stroke="#8b9aa5"/><circle r="6" fill="#d5ae52"/>
+              </g>
+              <g class="assisted-path"><path d="M240 79V176" stroke="#075cbd" stroke-width="3" stroke-linecap="round"/><circle cx="240" cy="176" r="7" fill="#075cbd" stroke="white" stroke-width="3"/><path d="M240 183Q271 205 263 236" stroke="#075cbd" stroke-width="2" stroke-dasharray="3 5" fill="none"/><circle cx="263" cy="236" r="5" fill="white" stroke="#075cbd" stroke-width="2"/><path d="M253 176H308" stroke="#8597ac"/><text x="317" y="181" class="diagram-label">Entry point</text><text x="272" y="248" class="diagram-label">Operator control</text></g>
+              <g class="manual-path"><path d="M350 76C330 130 316 161 284 212S257 264 251 308" stroke="#687888" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="251" cy="308" r="6" fill="#687888" stroke="white" stroke-width="2"/><text x="309" y="153" class="diagram-label">Operator-directed</text></g>
+              <g class="autonomous-path"><path d="M240 79V274" stroke="#075cbd" stroke-width="3" stroke-linecap="round"/><circle cx="240" cy="279" r="7" fill="#075cbd" stroke="white" stroke-width="3"/><text x="267" y="201" class="diagram-label">Planned approach</text></g>
+            </svg>
+            <figcaption>Conceptual cross-section · illustrative paths, not recorded data</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="section section-tinted" aria-labelledby="demo-title">
+      <div class="container demo-grid">
+        <div><p class="eyebrow">See the system</p><h2 id="demo-title">From perception<br>to guided approach.</h2><p>The demonstration will follow a selected flower from detection to automatic preparation and operator-assisted movement.</p><ul class="demo-outline"><li>Flower detection and target selection</li><li>Normal alignment and hemisphere entry</li><li>Touch X translation and force feedback</li><li>Manual and Assisted approach comparison</li></ul><span class="pending-label" id="video-status">Demonstration video pending</span></div>
+        <div id="video-container" class="video-container">
+          <div class="video-placeholder" id="video-placeholder">
+            <img src="assets/detections.png" alt="RGB-D camera view with detected strawberry flowers highlighted" width="800" height="600" loading="lazy">
+            <div class="video-placeholder-copy"><svg width="36" height="36" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="4" y="6" width="24" height="20" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M10 6v20M22 6v20M4 12h6m12 0h6M4 20h6m12 0h6" stroke="currentColor" stroke-width="1.5"/></svg><h3>Video coming soon</h3><p>The recording will appear here.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="paper" class="section" aria-labelledby="paper-title">
+      <div class="container">
+        <div class="paper-layout">
+          <a class="paper-cover" href="assets/project-paper.pdf" target="_blank" rel="noopener" data-paper-link aria-label="Open the current project paper"><img src="assets/paper-cover.jpg" alt="First page of the project paper, Visual–Haptic Shared Autonomy for Robotic Pollination in Greenhouse Environments" width="657" height="850" loading="lazy"></a>
+          <div class="paper-copy"><p class="eyebrow">The paper &amp; code</p><h2 id="paper-title">The method,<br>in more detail.</h2><p class="paper-full-title">Visual–Haptic Shared Autonomy for Robotic Pollination in Greenhouse Environments</p><p>The working paper describes the perception pipeline, hemisphere approach, haptic motion mapping, force rendering, and planned comparisons.</p><p class="paper-meta">Working draft <span>·</span> PDF <span>·</span> <span id="paper-pages">9 pages</span></p><div class="button-row"><a class="button button-primary" href="assets/project-paper.pdf" target="_blank" rel="noopener" data-paper-link>Open paper</a><a class="button button-secondary" href="assets/project-paper.pdf" download="KU-Robotic-Pollination-Paper.pdf" data-paper-download>Download PDF</a></div><p class="small-note">The draft includes placeholders for the recorded control plots.</p><div class="repository-row"><div><h3>Explore the implementation</h3><p>ROS, Unity, Quest 3, and Touch X integration.</p></div><a class="text-link" href="https://github.com/MYassinH/cogrobo_proj" target="_blank" rel="noopener noreferrer" data-github-link>GitHub repository</a></div><p class="small-note" id="repository-note">The repository is currently private; GitHub access is required.</p></div>
+        </div>
+        <details class="paper-preview"><summary>Preview the paper on this page</summary><div id="paper-embed"><p><a href="assets/project-paper.pdf" target="_blank" rel="noopener" data-paper-link>Open the PDF in a new tab</a> if your browser does not support the preview.</p></div></details>
+      </div>
+    </section>
+
+    <section id="team" class="section section-tinted" aria-labelledby="team-title">
+      <div class="container team-grid">
+        <div><p class="eyebrow">People &amp; course</p><h2 id="team-title">The project team.</h2><div class="team-list" id="team-list"><div class="team-member"><span class="initials" aria-hidden="true">MY</span><div><h3>Mohd. Yassin Ibrahim</h3><p>Project team</p></div></div><div class="team-member"><span class="initials" aria-hidden="true">OB</span><div><h3>Omar Belal</h3><p>Project team</p></div></div><div class="team-member"><span class="initials" aria-hidden="true">NM</span><div><h3>Nur Cholis Majid</h3><p>Project team</p></div></div></div></div>
+        <div class="course-details"><p class="eyebrow">Khalifa University · Abu Dhabi</p><dl><div><dt>Course</dt><dd id="course-name" class="placeholder-text">Course title and code to be confirmed</dd></div><div><dt>Instructor(s)</dt><dd id="instructor-names" class="placeholder-text">Instructor names to be added</dd></div><div><dt>Project focus</dt><dd>Cognitive robotics, perception, and human–robot interaction</dd></div></dl></div>
+      </div>
+    </section>
+
+    <section class="section future-section" aria-labelledby="future-title"><div class="container"><p class="eyebrow">Looking ahead</p><h2 id="future-title">Beyond the current prototype.</h2><div class="future-grid"><div><h3>Model the surrounding plant</h3><p>Build collision geometry from depth-camera data to study unintended contact with leaves and stems, then evaluate damage using validated contact models or physical measurements.</p></div><div><h3>Optimise and compare controllers</h3><p>Replace trial-and-error gain tuning with systematic optimisation and compare the current approach with alternatives, including sliding-mode control.</p></div></div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><div><span class="footer-title">Visual–haptic shared autonomy</span><p>A student course project at Khalifa University.</p></div><div class="footer-links"><a href="https://www.ku.ac.ae/" target="_blank" rel="noopener noreferrer">Khalifa University</a><a href="https://github.com/MYassinH/cogrobo_proj" target="_blank" rel="noopener noreferrer" data-github-link>GitHub</a><a href="assets/project-paper.pdf" target="_blank" rel="noopener" data-paper-link>Paper</a></div></div></footer>
+  <div class="visually-hidden" id="site-status" role="status" aria-live="polite"></div>
+</body>
+</html>

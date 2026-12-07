@@ -1,0 +1,49 @@
+GITHUB PAGES WEBSITE - UPDATE GUIDE
+
+Working copy: /home/myassin/cog_robo_final/github-website
+Website URL after publishing: https://myassinh.github.io/robotic-pollination/
+Website repository: https://github.com/MYassinH/robotic-pollination
+Main implementation repository: https://github.com/MYassinH/cogrobo_proj
+
+This separate public repository contains the website and public paper only.
+It does not change access to the private robot implementation repository.
+GitHub Pages serves the docs/ folder of the main branch. docs/.nojekyll
+keeps the site as ordinary static HTML/CSS/JavaScript with no framework build.
+
+MISSING DETAILS AND VIDEO
+Edit docs/project.json to provide courseName, courseCode, and instructors.
+For a video, copy an MP4/WebM into docs/media/ and set videoUrl to the
+relative filename, e.g. media/demonstration.mp4. Alternatively use a YouTube
+watch/share URL. A file can be uploaded in this conversation or supplied by
+local file path; ask the assistant to update and publish the GitHub website.
+Current placeholders remain visible until real information is supplied.
+
+UPDATING THE PAPER
+Run make refresh-paper. It compiles the manuscript in the parent workspace,
+copies its PDF to docs/assets/project-paper.pdf, refreshes the thumbnail,
+and updates the configured page count. Then commit and push these website
+changes. The manuscript still has its planned control-plot placeholders.
+
+PREVIEW AND CHECKS
+Run make check, then make preview and open http://127.0.0.1:8765.
+No npm dependencies are required. The Makefile uses the local Node runtime
+in ../.website-tools; on another computer use make check NODE=node.
+
+PUBLISH AN UPDATE
+After checking the edits, commit and push to the website repository's main
+branch. GitHub Pages automatically rebuilds from /docs. GitHub's repository
+Settings > Pages shows the publication URL and build status. Preserve the
+existing directory name, relative asset paths, and .nojekyll file.
+
+ACCESS
+The website and its paper are public. The GitHub button on the website
+links to the robot implementation, which remains private and requires its
+existing collaborator access. Publishing this website does not change that.
+
+CREDITS
+The university logo is the official asset from:
+https://www.ku.ac.ae/wp-content/uploads/2021/08/cropped-logo.png
+Identity guidance:
+https://www.ku.ac.ae/media/visual-identity-and-branding-guidelines
+Images and manuscript come from the project workspace. The mode diagram
+is a conceptual illustration, not a measured experimental trajectory.
