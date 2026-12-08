@@ -8,7 +8,7 @@ TIAGo simulation, and Touch X shared control.
 The website includes the project overview, control-mode illustration, team, acknowledgements,
 current paper, four recorded control plots, and a demonstration-video section. The course is ROBO 755
 Cognitive Robotics, instructed by Dr. Jorge Dias. The demonstration
-recording is marked as pending until supplied.
+recording is embedded on the website.
 
 ## Structure
 

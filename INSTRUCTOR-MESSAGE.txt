@@ -7,8 +7,7 @@ visual-haptic shared autonomy:
 https://myassinh.github.io/robotic-pollination/
 
 It includes the project overview, control-mode explanation, current paper,
-team members, and GitHub link. The demonstration video is marked as
-pending and will be added shortly.
+team members, GitHub link, and demonstration video.
 
 We would appreciate your feedback.
 

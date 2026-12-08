@@ -4,8 +4,8 @@ const modes = {
   manual: {
     kicker: "Operator-directed movement.",
     title: "Every approach decision stays with the operator.",
-    description: "Keyboard commands translate and rotate the tool. The operator chooses its approach direction and depth without automatic flower-normal alignment or hemisphere entry.",
-    features: ["No flower-relative automatic preparation.", "No Touch X hemisphere or force rendering.", "General joint, collision, and stopping safeguards remain."],
+    description: "The operator translates the end effector using the stylus. Approach direction and depth remain under operator control, without automatic normal alignment, hemisphere entry or haptic force rendering.",
+    features: ["No flower-relative automatic preparation.", "No hemisphere constraint or haptic force rendering.", "General joint, collision, and stopping safeguards remain."],
     diagram: "A conceptual operator-directed path approaches the flower without an active hemisphere constraint. The illustrated path is not a measured Manual run."
   },
   assisted: {
@@ -13,7 +13,7 @@ const modes = {
     title: "An aligned start, then human control.",
     description: "One stylus activation starts collision-checked preparation and normal alignment. The robot then enters the hemisphere and centres the stylus before handing translation to the operator.",
     features: ["Automatic preparation ends inside the dome.", "The tool keeps pointing along the inward normal.", "Motion guards and bounded force cues remain active."],
-    diagram: "The solid blue marker shows entry at the hemisphere apex. Automatic preparation continues inside before operator handover."
+    diagram: "The solid blue marker shows the automatic approach endpoint inside the hemisphere, followed by operator-controlled translation."
   }
 };
 

@@ -10,7 +10,7 @@ It does not change access to the private robot implementation repository.
 GitHub Pages serves the docs/ folder of the main branch. docs/.nojekyll
 keeps the site as ordinary static HTML/CSS/JavaScript with no framework build.
 
-COURSE DETAILS AND MISSING VIDEO
+COURSE DETAILS AND VIDEO
 Course: ROBO 755 Cognitive Robotics. Instructor: Dr. Jorge Dias.
 These are set in docs/project.json; member names have no generic role labels.
 The acknowledgements are listed in docs/index.html with the same styling as
@@ -19,7 +19,7 @@ For a video, copy an MP4/WebM into docs/media/ and set videoUrl to the
 relative filename, e.g. media/demonstration.mp4. Alternatively use a YouTube
 watch/share URL. A file can be uploaded in this conversation or supplied by
 local file path; ask the assistant to update and publish the GitHub website.
-The video placeholder remains visible until a recording is supplied.
+The supplied demonstration is embedded from docs/media/demonstration.mp4.
 
 UPDATING THE PAPER
 Run make refresh-paper. It compiles the manuscript in the parent workspace,
@@ -27,7 +27,7 @@ copies its PDF to docs/assets/project-paper.pdf, refreshes the thumbnail,
 and updates the configured page count. Then commit and push these website
 changes. Recorded control plots are displayed in the paper and on the website.
 Their PDFs and PNG previews are in docs/assets/. The red position references
-come from the older camera estimate documented in the paper.
+show the estimated flower centre documented in the paper.
 
 PREVIEW AND CHECKS
 Run make check, then make preview and open http://127.0.0.1:8765.
